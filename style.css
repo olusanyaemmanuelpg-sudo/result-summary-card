@@ -163,4 +163,8 @@ body {
 	.left .rating {
 		margin-bottom: 5;
 	}
+	.right .item {
+		height: 50px;
+		font-size: 1.1rem;
+	}
 }
