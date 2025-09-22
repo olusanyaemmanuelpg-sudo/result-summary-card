@@ -1,0 +1,20 @@
+/** @format */
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body {
+	background-color: hsl(221, 100%, 96%);
+	font-family: 'Hanken Grotesk';
+	display: grid;
+	place-items: center;
+	min-height: 100vh;
+}
+.container {
+	display: flex;
+	justify-content: space-between;
+	gap: 2rem;
+	max-width: 1440px;
+}
